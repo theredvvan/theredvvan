@@ -15,7 +15,7 @@ I help growing businesses stand out, get noticed, and sell more<br/>through stra
 
 <br/>
 
-<img src="matrix.svg" width="420" alt="" />
+<img src="matrix.svg" width="560" alt="Attention is all you need." />
 
 <br/><br/>
 
