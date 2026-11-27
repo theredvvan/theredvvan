@@ -5,8 +5,8 @@
 <h1>Redwan Outhouna</h1>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=A1A1AA&center=true&vCenter=true&width=620&lines=Branding+that+stands+out;Marketing+that+sells;Design%2C+video+and+web+that+convert" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=52525B&center=true&vCenter=true&width=620&lines=Branding+that+stands+out;Marketing+that+sells;Design%2C+video+and+web+that+convert" alt="" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=A1A1AA&center=true&vCenter=true&width=620&lines=Attention+is+all+you+need.;Branding+that+stands+out;Marketing+that+sells;Built+to+compete+with+the+top+1%25" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=52525B&center=true&vCenter=true&width=620&lines=Attention+is+all+you+need.;Branding+that+stands+out;Marketing+that+sells;Built+to+compete+with+the+top+1%25" alt="" />
 </picture>
 
 <br/><br/>
@@ -24,6 +24,22 @@ I help growing businesses stand out, get noticed, and sell more<br/>through stra
 </div>
 
 <br/>
+
+---
+
+### Principles
+
+**Attention is all you need.**  
+Win it first, then earn it.
+
+**Clarity converts.**  
+Say one thing, and say it well.
+
+**Consistency compounds.**  
+The top 1% show up every day.
+
+**Taste is a moat.**  
+Details are what people remember.
 
 ---
 
