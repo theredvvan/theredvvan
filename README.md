@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="orb.svg" width="150" alt="" />
+<img src="matrix-demo.gif" width="220" alt="" />
 
 <h1>Redwan Outhouna</h1>
 
